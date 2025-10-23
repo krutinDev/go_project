@@ -1,40 +1,18 @@
 ```markdown
-# 🧩 go_project
+🧩 go_project
 
 Коллекция небольших учебных и демонстрационных проектов на Go.  
 Каждый подпроект независим и содержит свой `go.mod`.
 
 ---
 
-## ⚙️ Общая информация
+⚙️ Общая информация
 - Язык: Go (рекомендуется ≥ 1.20)
 - Запуск: каждый подпроект запускается отдельно (`go run .` или `go run ./cmd/server`)
-- .gitignore: все `text.txt` исключены из репозитория
-
 ---
 
-## 📁 Структура
-```
 
-go_project
-├─ bookstore/
-├─ bookstore_unittest/
-├─ config_demo/
-├─ go-cache-demo/
-├─ go-rest-api/
-│  ├─ cmd/server/
-│  └─ internal/...
-├─ json-service/
-├─ kvstore-demo/
-├─ parallel-sum-go/
-├─ sortdemo/
-└─ .gitignore
-
-```
-
----
-
-## 🚀 Как запустить
+🚀 Как запустить
 Перейдите в папку нужного проекта и выполните:
 ```bash
 cd <папка_проекта>
