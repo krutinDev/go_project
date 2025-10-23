@@ -1,0 +1,25 @@
+mode: set
+bookstore_unittest/main.go:37.48,39.2 1 1
+bookstore_unittest/main.go:42.51,43.21 1 1
+bookstore_unittest/main.go:43.21,45.3 1 1
+bookstore_unittest/main.go:46.2,47.18 2 1
+bookstore_unittest/main.go:47.18,49.3 1 1
+bookstore_unittest/main.go:50.2,50.42 1 1
+bookstore_unittest/main.go:54.36,55.14 1 1
+bookstore_unittest/main.go:55.14,57.3 1 1
+bookstore_unittest/main.go:58.2,58.21 1 1
+bookstore_unittest/main.go:58.21,60.3 1 1
+bookstore_unittest/main.go:61.2,62.12 2 1
+bookstore_unittest/main.go:66.31,73.2 1 1
+bookstore_unittest/main.go:75.13,106.37 9 0
+bookstore_unittest/main.go:106.37,108.3 1 0
+bookstore_unittest/main.go:108.8,112.3 3 0
+bookstore_unittest/main.go:115.2,116.16 2 0
+bookstore_unittest/main.go:116.16,119.3 2 0
+bookstore_unittest/main.go:120.2,125.65 4 0
+bookstore_unittest/main.go:125.65,128.3 2 0
+bookstore_unittest/main.go:129.2,133.16 3 0
+bookstore_unittest/main.go:133.16,136.3 2 0
+bookstore_unittest/main.go:137.2,138.65 2 0
+bookstore_unittest/main.go:138.65,141.3 2 0
+bookstore_unittest/main.go:142.2,143.27 2 0

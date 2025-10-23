@@ -1,0 +1,21 @@
+{
+  "id": "bk-001",
+  "title": "The Go Programming Journey",
+  "author": "Jane Doe",
+  "price_cents": 1439,
+  "in_stock": 8,
+  "tags": [
+    "programming",
+    "go",
+    "bestseller"
+  ],
+  "dimensions": {
+    "width_cm": 15,
+    "height_cm": 23,
+    "depth_cm": 3
+  },
+  "publisher": {
+    "name": "Gopher Press",
+    "country": "USA"
+  }
+}

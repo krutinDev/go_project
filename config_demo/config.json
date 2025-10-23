@@ -1,0 +1,11 @@
+{
+  "app_name": "Bookstore API",
+  "port": 9000,
+  "debug": true,
+  "log_level": "debug",
+  "read_timeout_seconds": 10,
+  "db": {
+    "dsn": "postgres://user:pass@localhost:5432/bookstore?sslmode=disable",
+    "max_open_conns": 20
+  }
+}
